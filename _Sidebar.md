@@ -8,3 +8,6 @@
 
 [Game Configuration](https://github.com/GoldenPotato137/Snake/wiki/Game-Configuration)
 
+# Contribute
+[Help Translate](https://github.com/GoldenPotato137/Snake/wiki/Help-Translate) 
+
